@@ -1,0 +1,70 @@
+/* ============================================
+   CSS Custom Properties — Design Tokens
+   Portfolio: Muduganti Venkateshwar Reddy
+   ============================================ */
+
+:root {
+  /* === Colors === */
+  --bg-primary:      #06060f;
+  --bg-secondary:    #0d0d1a;
+  --bg-card:         #10101f;
+  --bg-card-hover:   #151528;
+
+  --accent:          #00ffc8;
+  --accent-dim:      rgba(0, 255, 200, 0.10);
+  --accent-glow:     rgba(0, 255, 200, 0.22);
+
+  --accent2:         #7b5cf0;
+  --accent2-dim:     rgba(123, 92, 240, 0.10);
+  --accent2-glow:    rgba(123, 92, 240, 0.22);
+
+  --color-red:       #ff6b6b;
+  --color-orange:    #ffa94d;
+  --color-green:     #51cf66;
+  --color-blue:      #74c0fc;
+
+  --text-primary:    #f0f0f8;
+  --text-secondary:  #8888aa;
+  --text-muted:      #4a4a6a;
+
+  --border:          rgba(255, 255, 255, 0.06);
+  --border-accent:   rgba(0, 255, 200, 0.20);
+  --border-hover:    rgba(255, 255, 255, 0.12);
+
+  /* === Typography === */
+  --font-display:    'Syne', sans-serif;
+  --font-body:       'DM Sans', sans-serif;
+  --font-mono:       'Courier New', monospace;
+
+  /* === Spacing === */
+  --space-xs:   4px;
+  --space-sm:   8px;
+  --space-md:   16px;
+  --space-lg:   24px;
+  --space-xl:   40px;
+  --space-2xl:  64px;
+  --space-3xl:  120px;
+
+  /* === Border Radius === */
+  --radius-xs:  4px;
+  --radius-sm:  8px;
+  --radius-md:  14px;
+  --radius-lg:  22px;
+  --radius-xl:  32px;
+  --radius-full: 9999px;
+
+  /* === Shadows === */
+  --shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md:   0 4px 20px rgba(0, 0, 0, 0.35);
+  --shadow-card: 0 8px 40px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 40px rgba(0, 255, 200, 0.08);
+
+  /* === Layout === */
+  --max-width:   1200px;
+  --nav-height:  72px;
+
+  /* === Transitions === */
+  --transition:       all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast:  all 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow:  all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}

@@ -1,0 +1,18 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  transition: all 0.25s ease;
+}
+
+.card:hover {
+  border-color: var(--border2);
+  background: var(--surface2);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow);
+}
+
+.glow:hover {
+  box-shadow: var(--shadow-accent);
+  border-color: rgba(200,240,74,0.3);
+}

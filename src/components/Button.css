@@ -1,0 +1,64 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 28px;
+  border-radius: 100px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  transition: var(--transition);
+  cursor: pointer;
+  white-space: nowrap;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn--small {
+  padding: 8px 18px;
+  font-size: 0.8rem;
+}
+
+.btn--primary {
+  background: var(--accent);
+  color: #06060f;
+}
+.btn--primary:hover {
+  background: #00e6b3;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 255, 200, 0.3);
+}
+
+.btn--outline {
+  background: transparent;
+  border: 1.5px solid var(--border-accent);
+  color: var(--accent);
+}
+.btn--outline:hover {
+  background: var(--accent-dim);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.btn--ghost {
+  background: transparent;
+  border: 1.5px solid var(--border);
+  color: var(--text-secondary);
+}
+.btn--ghost:hover {
+  border-color: var(--text-secondary);
+  color: var(--text-primary);
+  background: rgba(255,255,255,0.04);
+}
+
+.btn--purple {
+  background: var(--accent2);
+  color: #fff;
+}
+.btn--purple:hover {
+  background: #6a4de0;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(123, 92, 240, 0.3);
+}
